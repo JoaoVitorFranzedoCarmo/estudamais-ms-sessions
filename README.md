@@ -65,3 +65,13 @@ npm run dev
 docker build -t estudamais-ms-sessions .
 docker run -p 4001:4001 --env-file .env estudamais-ms-sessions
 ```
+
+## Equipe
+
+Fernando Chociai  
+Gabriel Coltre  
+João Marcelo  
+João Vitor Franzedo Carmo  
+Leander Hallu  
+
+PUCPR — Projeto PJBL 2026
